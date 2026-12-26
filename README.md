@@ -127,16 +127,7 @@ python -m unittest discover -s tests -v
 
 Pour vérifier la version 1.1, copier la variante comme à l'étape 6 puis relancer. Restaurer la variante messages-v1.py si désiré.
 
-## 9. Nettoyage
+<img width="707" height="573" alt="image" src="https://github.com/user-attachments/assets/53372ffe-8400-46d8-840f-0cc7899a959a" />
+<img width="649" height="405" alt="image" src="https://github.com/user-attachments/assets/45424305-99c1-4cbd-8c14-164abd63b260" />
 
-```bash
-docker stop mon-conteneur-v2
-docker rm mon-conteneur-v2
-docker rmi ma-application:1.0 ma-application:1.1
-```
 
-L'image de base reste disponible. Ne supprimer que les conteneurs et images du TP.
-
-## Validation
-
-Le ZIP contient le projet complet avec Dockerfile et README. Les tests Python et les réponses du serveur HTTP de secours ont été vérifiés localement. Docker et Flask étaient absents de l'environnement de préparation : le build de l'image, le cache Docker, les logs du conteneur et l'exécution Flask doivent être vérifiés sur la machine équipée.
